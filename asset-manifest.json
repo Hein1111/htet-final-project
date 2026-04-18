@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/htet-final-project/static/css/main.3e1aaf64.css",
+    "main.js": "/htet-final-project/static/js/main.059298d5.js",
+    "static/media/profile.jpg": "/htet-final-project/static/media/profile.57447221938b96323737.jpg",
+    "index.html": "/htet-final-project/index.html",
+    "main.3e1aaf64.css.map": "/htet-final-project/static/css/main.3e1aaf64.css.map",
+    "main.059298d5.js.map": "/htet-final-project/static/js/main.059298d5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3e1aaf64.css",
+    "static/js/main.059298d5.js"
+  ]
+}
